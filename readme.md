@@ -24,7 +24,7 @@
 
 <div align="center">
 
-[![Wiki](https://img.shields.io/badge/Wiki-docs-black)](https://github.com/ispong/spring-oxygen/wiki)
+[![Wiki](https://img.shields.io/badge/Wiki-docs-important)](https://github.com/ispong/spring-oxygen/wiki)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/ispong/spring-oxygen/blob/main/CONTRIBUTING.md)
 [![Gitpod ready-to-code](https://img.shields.io/badge/Gitpod-ready--to--code-blue?logo=gitpod)](https://gitpod.io/#https://github.com/ispong/spring-oxygen)
 
@@ -40,9 +40,10 @@
 
 ## 🐣 Intro
 
-[Spring Oxygen](https://github.com/ispong/spring-oxygen) is integration framework for [Spring](https://spring.io/).
-It is important to state that this project is personally developed and maintained, and enterprise projects are recommended to be used with caution.
-Welcome to develop together, hope to become an enterprise-level integration framework.
+[Spring Oxygen](https://github.com/ispong/spring-oxygen) is rapid development integration framework for [Spring](https://spring.io/).
+**Important statement, enterprise-level development is recommended to be used with caution!**
+For instructions on use, please check the [Wiki](https://github.com/ispong/spring-oxygen/wiki) carefully.
+Welcome to develop and maintain together, please follow the [github development](https://github.com/ispong/spring-oxygen/blob/main/CONTRIBUTING.md) specification.
 
 ## 📦 Installation
 
