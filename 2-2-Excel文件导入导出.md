@@ -56,7 +56,7 @@ public class ExcelController {
                 new Dog("Tom", 12, "swim"),
                 new Dog("Gar", 16, "eat"));
 
-        String fileName = java.net.URLEncoder.encode("狗狗Excel", StandardCharsets.UTF_8);
+        String fileName = java.net.URLEncoder.encode("狗狗Excel", "UTF-8");
         ExcelUtils.generate(dogList, fileName, response);
     }
 
