@@ -20,7 +20,7 @@
   * 1 [初始化Spring项目](https://github.com/isxcode/spring-oxygen/wiki/1-1-%E5%88%9D%E5%A7%8B%E5%8C%96Spring%E9%A1%B9%E7%9B%AE)
   * 2 [引用Spring Oxygen](https://github.com/isxcode/spring-oxygen/wiki/1-2-%E5%BC%95%E7%94%A8Spring-Oxygen) 
 * Ⅱ. [Oxygen Core]()
-  * 1 [发送电子邮件]()
+  * 1 [发送电子邮件](https://github.com/isxcode/spring-oxygen/wiki/2-1-%E5%8F%91%E9%80%81%E7%94%B5%E5%AD%90%E9%82%AE%E4%BB%B6)
   * 2 [Excel文件导入导出]()
   * 3 [Freemarker模板使用]()
   * 4 [Http请求]()
