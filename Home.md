@@ -12,13 +12,12 @@
     Spring rapid development integration framework.
 </h4>
 
-```
-1. [Oxygen Spring Boot Starter]()
- 1. [初始化Spring项目]()
- 2. [引用Spring Oxygen]() 
-2- [Oxygen Core]()
- 2-1 [发送电子邮件]()
- 2-2 [Excel文件导入导出]()
+* 1 [Oxygen Spring Boot Starter]()
+ * 1-1 [初始化Spring项目]()
+ * 1-2 [引用Spring Oxygen]() 
+* 2 [Oxygen Core]()
+ * 2-1 [发送电子邮件]()
+ * 2-2 [Excel文件导入导出]()
  2-3 [Freemarker模板使用]()
  2-4 [Http请求]()
  2-5 [随机工具类]()
@@ -38,4 +37,3 @@
  4-1 [启用Freecode]()
  4-2 [配置Freecode]()
  4-3 [高阶使用]（）
-```
