@@ -12,9 +12,9 @@
     Spring rapid development integration framework.
 </h4>
 
-<h3 align="center">
+<h2>
 Catalogue
-</h3>
+</h2>
 
 * Ⅰ. [Oxygen Spring Boot Starter]()
   * 1 [初始化Spring项目]()
