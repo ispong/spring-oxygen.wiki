@@ -12,10 +12,10 @@
     Spring rapid development integration framework.
 </h4>
 
-* Ⅰ. [Oxygen Spring Boot Starter]()
+Ⅰ. [Oxygen Spring Boot Starter]()
   1. [初始化Spring项目]()
   2. [引用Spring Oxygen]() 
-* Ⅱ. [Oxygen Core]()
+Ⅱ. [Oxygen Core]()
   1. [发送电子邮件]()
   * 2-2 [Excel文件导入导出]()
   * 2-3 [Freemarker模板使用]()
