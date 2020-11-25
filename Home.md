@@ -1,4 +1,4 @@
-* <p align="center">
+<p align="center">
   <a href="https://github.com/ispong/spring-oxygen">
     <img alt="spring-oxygen" width="500" src="https://gitee.com/ispong/blog-images/raw/master/design/oxygen.png">
   </a>
