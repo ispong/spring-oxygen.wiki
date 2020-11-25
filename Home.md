@@ -12,9 +12,9 @@
     Spring rapid development integration framework.
 </h4>
 
-<h2>
+<h3>
    Spring Oxygen Reference Guide
-</h2>
+</h3>
 
 * Ⅰ. [Oxygen Spring Boot Starter]()
   * 1 [初始化Spring项目]()
