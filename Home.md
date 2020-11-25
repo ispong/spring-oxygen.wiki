@@ -13,8 +13,8 @@
 </h4>
 
 * Ⅰ. [Oxygen Spring Boot Starter]()
-  * 1. [初始化Spring项目]()
-  * 2. [引用Spring Oxygen]() 
+  * 1 [初始化Spring项目]()
+  * 2 [引用Spring Oxygen]() 
 * Ⅱ. [Oxygen Core]()
   * 1. [发送电子邮件]()
   * 2-2 [Excel文件导入导出]()
