@@ -38,6 +38,6 @@
     * 3.4 [查]()
   * 4 [高阶操作]()
 * Ⅳ [Oxygen Freecode]()
-  * 1 [启用Freecode]()
+  * 1 [启用Freecode](https://github.com/isxcode/spring-oxygen/wiki/4-1-%E5%90%AF%E7%94%A8Freecode)
   * 2 [配置Freecode]()
   * 3 [高阶使用]()
