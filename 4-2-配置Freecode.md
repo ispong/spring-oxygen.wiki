@@ -5,4 +5,9 @@ oxygen:
   freecode:
     author: ispong                                       # 开发者姓名
     module-path: com.isxcode.demo.oxygen                 # 文件生成地址
+
+server:
+  tomcat:
+    uri-encoding: UTF-8                                  # 如果报错 Invalid character found in method name
 ```
+
