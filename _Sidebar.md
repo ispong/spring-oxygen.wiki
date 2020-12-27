@@ -1,1 +1,1 @@
-https://isxcode.gitee.io/
+https://support.isxcode.com/

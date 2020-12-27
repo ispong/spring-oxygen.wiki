@@ -1,7 +1,7 @@
-### 改
+### Update
 
 ```
-   @GetMapping("/updateDogs")
+    @GetMapping("/updateDogs")
     public List<DogsEntity> updateDogs() {
 
         Flysql.update(DogsEntity.class)

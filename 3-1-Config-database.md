@@ -1,4 +1,4 @@
-### 单数据源配置
+### Config database
 
 ```
 spring:

@@ -1,4 +1,4 @@
-### 配置Freecode
+### Config Freecode
 
 ```
 oxygen:

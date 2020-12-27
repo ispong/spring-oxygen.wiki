@@ -1,7 +1,7 @@
-### 增
+### Save
 
 ```
-@GetMapping("/saveDogs")
+	@GetMapping("/saveDogs")
     public List<DogsEntity> saveDogs() {
 
         DogsEntity dogsEntity = DogsEntity.builder().age(12).name("li").build();

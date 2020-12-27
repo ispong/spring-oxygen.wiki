@@ -1,4 +1,4 @@
-### 删
+### Delete
 
 ```
     @GetMapping("/deleteDogs")

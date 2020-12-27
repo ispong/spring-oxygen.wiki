@@ -1,6 +1,6 @@
-### 发送电子邮件
+### Email utils
 
-#### 修改spring配置文件
+#### config spring properties
 
 ```
 spring:

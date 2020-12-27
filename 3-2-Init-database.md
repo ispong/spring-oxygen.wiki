@@ -1,4 +1,4 @@
-### 数据库初始化 （目前只支持spring单数据源初始化）
+### Init database （目前只支持spring单数据源初始化）
 
 ```
 spring:
