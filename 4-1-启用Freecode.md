@@ -1,4 +1,4 @@
-### Use Freecode
+### 启用Freecode
 
 ```
 package com.isxcode.demo.oxygen;

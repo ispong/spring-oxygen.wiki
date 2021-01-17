@@ -1,17 +1,17 @@
-### Init spring project
+### 初始化Spring项目
 
-1. Init from spring website -- https://start.spring.io/
+1. 从Spring官网初始化项目 -- https://start.spring.io/
 
-- choose gradle
+- 建议使用Gradle构建项目
 
-2. Add base dependencies
+2. 选择官网基础 Dependencies
 
 - Lombok
 - Spring Web
 
 ![img](https://gitee.com/isxcode/blogs-galaxy-images/raw/master/oxygen/bd0064ce4010736e9bf98a33a91a720.png)
 
-3. Unzip project
+3. Generate 解压项目
 
 ```
 cd demo

@@ -1,1 +1,1 @@
-Welcome ！[Back Home](https://github.com/isxcode/spring-oxygen/wiki)
+Welcome ！

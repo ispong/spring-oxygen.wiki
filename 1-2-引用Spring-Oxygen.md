@@ -1,4 +1,4 @@
-### Use spring-oxygen
+### 引用Spring Oxygen
 
 #### Install
 
@@ -20,7 +20,7 @@ dependencies {
 }
 ```
 
-#### Start up and Test
+#### 启动项目测试
 
 ```
 cd demo
